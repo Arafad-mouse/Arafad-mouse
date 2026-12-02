@@ -8,6 +8,11 @@
 <p align="center">
   <a href="https://github.com/Arafad-mouse">GitHub</a>
   · <a href="https://github.com/Arafad-mouse?tab=repositories">Projects</a>
+  · <a href="https://github.com/Arafad-mouse?tab=overview#-">Contributions</a>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Arafad-mouse&show_icons=true&hide_title=true&hide_rank=true&hide_border=true&theme=transparent&include_all_commits=true" alt="GitHub activity summary" />
 </p>
 
 ---
