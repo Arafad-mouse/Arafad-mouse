@@ -1,20 +1,20 @@
 # Arafat Mouse Omer
 
-<p align="center">
-  <strong>Software Engineer · Product Builder · Creative Designer</strong><br/>
-  Building practical digital products, financial systems, and scalable software.
-</p>
-
-<p align="center">
-  <a href="https://github.com/Arafad-mouse">GitHub</a>
-  · <a href="https://github.com/Arafad-mouse?tab=repositories">Projects</a>
-  · <a href="https://github.com/Arafad-mouse?tab=overview#-">Contributions</a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arafad-mouse&show_icons=true&hide_title=true&hide_rank=true&hide_border=true&theme=transparent&include_all_commits=true" alt="GitHub activity summary" />
-</p>
-
+<table>
+  <tr>
+    <td width="42%" valign="middle">
+      <strong>Software Engineer · Product Builder · Creative Designer</strong>
+      <br/><br/>
+      Building practical digital products, financial systems, and scalable software.
+      <br/><br/>
+      <a href="https://github.com/Arafad-mouse">GitHub</a>
+      · <a href="https://github.com/Arafad-mouse?tab=repositories">Projects</a>
+    </td>
+    <td width="58%" valign="middle">
+      <img src="https://ghchart.rshah.org/409ba5/Arafad-mouse" alt="Arafat Mouse's GitHub contribution graph" width="100%" />
+    </td>
+  </tr>
+</table>
 ---
 
 ## About
