@@ -1,43 +1,68 @@
-## Profile
+# Arafat Mouse Omer
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=arafad-mouse&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137786652%3Fu%3D0cd7a0dbbdc1a1e6dfd396e8d8980c51fe0be4ca%26v%3D4" alt="arafad-mouse hero visual" />
+  <strong>Software Engineer · Product Builder · Creative Designer</strong><br/>
+  Building practical digital products, financial systems, and scalable software.
 </p>
 
-**Arafat Mouse Omer** · Frontend or full-stack engineer
+<p align="center">
+  <a href="https://github.com/Arafad-mouse">GitHub</a>
+  · <a href="https://github.com/Arafad-mouse?tab=repositories">Projects</a>
+</p>
+
+---
 
 ## About
 
-> Software Engineer and Creative Designer with a special focus on Design and Development.
+Software Engineer and Creative Designer based in **Hargeisa, Somaliland**. I work across product design and software development, turning business requirements into useful digital experiences.
 
-- Location: **Hargeisa, Somaliland**
-- Company: **Wadaag Bank**
-- Followers: **5** · Following: **14**
+My work spans:
 
-*Small, useful work over vague claims.*
+- FinTech, digital banking, and financial operations
+- SaaS and business management platforms
+- Web and mobile application development
+- Product architecture, UI/UX, and creative direction
 
-## Stack
+## Selected Projects
 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![PLpgSQL](https://img.shields.io/badge/PLpgSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![TSQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+| Project | Overview | |
+|---|---|---|
+| **Gurigate** | Property and real-estate management platform. | [Source](https://github.com/Arafad-mouse/Gurigate-02) |
+| **Buul** | Rental marketplace for Somalia, with a Flutter app, Express/PostgreSQL API, and React admin. | Private project |
+| **Sarraf Exchange** | Currency exchange and financial operations platform, including ledger and cash-management workflows. | Private project |
+| **Easy Finance** | Financial and business management platform. | Private project |
+| **Rayah HR** | Human resource management platform. | Private project |
+| **MFI System** | Microfinance platform concept supporting Islamic financing workflows. | Private project |
+| **Wadaag Bank** | Digital banking and Murabaha financing solutions. | Private work |
+| **Easy Tech** | Hotel point-of-sale and business management software. | Private work |
 
-## Signals
+*Private projects are included as portfolio highlights only. Their source repositories and internal implementation are not publicly linked.*
 
-<table>
-<tr><td align="center"><b>6</b><br/><sub>repos</sub></td><td align="center"><b>1</b><br/><sub>stars</sub></td><td align="center"><b>40</b><br/><sub>contributions</sub></td></tr>
-</table>
+## Other Work
 
-## Projects
+Additional projects include **Fudaydiye** (multi-vendor marketplace), **Call A Doctor** (corporate healthcare website), **Hantta Travel**, **Easy Schooly**, **Rumi**, **Somsouk**, **Aduunyo Solutions**, and a **Trading Bot** research project.
+
+## Technology
+
+**Languages**  
+TypeScript · JavaScript · Dart · Python · Java · SQL
+
+**Frontend & Mobile**  
+React · Vue · Flutter · HTML · CSS · Tailwind CSS
+
+**Backend & Data**  
+Node.js · Express · PostgreSQL · Supabase · Firebase
+
+**Product & Design**  
+Figma · UI/UX · Product Design · Creative Direction
+
+## Connect
+
+- [GitHub](https://github.com/Arafad-mouse)
+- [LinkedIn](https://www.linkedin.com/)
+
+---
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=arafad-mouse&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137786652%3Fu%3D0cd7a0dbbdc1a1e6dfd396e8d8980c51fe0be4ca%26v%3D4" alt="arafad-mouse projects visual" />
+  <sub>Design with purpose. Engineer for impact.</sub>
 </p>
-
-## Contact
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=arafad-mouse&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137786652%3Fu%3D0cd7a0dbbdc1a1e6dfd396e8d8980c51fe0be4ca%26v%3D4" alt="arafad-mouse social visual" />
-</p>
-
-<a href="https://github.com/arafad-mouse">GitHub</a>
-
-<p align="center"><sub>Arafat Mouse Omer · <a href="https://www.gitskins.com/readme-generator?template=community-abhishek-s-a7r4">Abhishek S</a> template by <a href="https://www.gitskins.com/creators/abhi312k5">@abhi312k5</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
