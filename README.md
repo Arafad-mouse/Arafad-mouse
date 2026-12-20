@@ -1,107 +1,48 @@
-<!-- Green pixel-art profile README -->
+<!-- Animated contribution-square profile | Green theme | Sora-first typography -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Arafad-mouse/Arafad-mouse/main/assets/profile-hero.svg" alt="Arafat Mouse — Software Engineer and Product Builder" width="100%" />
+<a href="https://github.com/Arafad-mouse">
+  <img src="https://raw.githubusercontent.com/Arafad-mouse/Arafad-mouse/main/assets/profile-cards.svg" alt="Animated green contribution-square profile for Arafat Mouse Omer" width="100%" />
+</a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Arafad-mouse&color=15803d&style=flat-square)
-![GitHub followers](https://img.shields.io/github/followers/Arafad-mouse?label=Followers&style=flat-square&color=166534)
-![GitHub stars](https://img.shields.io/github/stars/Arafad-mouse?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=15803d)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-166534?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arafad-mouse)
+[![Repositories](https://img.shields.io/badge/Repositories-View%20projects-15803d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arafad-mouse?tab=repositories)
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/01-ABOUT-166534?style=flat-square" alt="01 About" />
-
-**Software Engineer · Product Builder · Creative Designer**
-
-Based in **Hargeisa, Somaliland**, I design and build digital products that connect thoughtful user experiences with practical business outcomes.
+## Live GitHub activity
 
 <div align="center">
 
-| <img src="https://img.shields.io/badge/FOCUS-166534?style=flat-square" /> | What I work on |
-|:--|:--|
-| **FinTech & Digital Banking** | Financial platforms, payment workflows, and operational systems |
-| **SaaS & Business Platforms** | Scalable tools for teams, SMEs, and organizations |
-| **Web & Mobile Engineering** | End-to-end application design and development |
-| **Product & Creative Design** | User experiences, visual systems, and brand communication |
+<img src="https://ghchart.rshah.org/22c55e/Arafad-mouse" alt="Arafat Mouse's GitHub contribution calendar" width="100%" />
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Arafad-mouse&show_icons=true&hide_border=true&bg_color=0D1F15&title_color=86EFAC&text_color=ECFDF3&icon_color=22C55E)](https://github.com/Arafad-mouse)
+
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arafad-mouse&layout=compact&hide_border=true&bg_color=0D1F15&title_color=86EFAC&text_color=ECFDF3)](https://github.com/Arafad-mouse?tab=repositories)
 
 </div>
 
-## <img src="https://img.shields.io/badge/02-SELECTED%20BUILDS-166534?style=flat-square" alt="02 Selected Builds" />
+## Selected projects
 
-| Project | What it does | Access |
+| Project | Description | Repository |
 |:--|:--|:--:|
-| **Gurigate** | Property and real-estate management platform | [Repository](https://github.com/Arafad-mouse/Gurigate-02) |
+| **Gurigate** | Property and real-estate management platform | [Source](https://github.com/Arafad-mouse/Gurigate-02) |
 | **Buul** | Rental marketplace for Somalia | Private |
 | **Sarraf Exchange** | Currency exchange and financial operations platform | Private |
+| **Rayah HR** | Human resources and recruitment platform | Private |
 | **Easy Finance** | Financial and business management platform | Private |
-| **Rayah HR** | Human resource management platform | Private |
-| **MFI System** | Microfinance and Islamic financing workflows | Private |
 | **Wadaag Bank** | Digital banking and Murabaha financing solutions | Private |
-| **Easy Tech** | Hotel POS and business management software | Private |
 
-<sub>Also contributed to Fudaydiye, Call A Doctor, Hantta Travel, Easy Schooly, Rumi, Somsouk, Aduunyo Solutions, and other digital projects.</sub>
-
-## <img src="https://img.shields.io/badge/03-TECH%20STACK-166534?style=flat-square" alt="03 Tech Stack" />
+## Connect
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="50%">
-
-**LANGUAGES & DATA**
-
-<img src="https://skillicons.dev/icons?i=ts,js,dart,python,java,postgres&theme=dark" alt="TypeScript, JavaScript, Dart, Python, Java, PostgreSQL" />
-
-</td>
-<td align="center" width="50%">
-
-**FRONTEND & MOBILE**
-
-<img src="https://skillicons.dev/icons?i=react,vue,flutter,html,css,tailwind&theme=dark" alt="React, Vue, Flutter, HTML, CSS, Tailwind CSS" />
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-**BACKEND & INFRASTRUCTURE**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,supabase,firebase,docker,git&theme=dark" alt="Node.js, Express, Supabase, Firebase, Docker, Git" />
-
-</td>
-<td align="center">
-
-**PRODUCT & DESIGN**
-
-<img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Figma, Photoshop, Illustrator" />
-
-</td>
-</tr>
-</table>
-
-</div>
-
-## <img src="https://img.shields.io/badge/04-GITHUB%20ACTIVITY-166534?style=flat-square" alt="04 GitHub Activity" />
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/15803d/Arafad-mouse" alt="Arafat Mouse's GitHub contribution graph" width="100%" />
-
-</div>
-
-## <img src="https://img.shields.io/badge/05-LET'S%20CONNECT-166534?style=flat-square" alt="05 Let's Connect" />
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-166534?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arafad-mouse)
-
-<br/><br/>
+[![GitHub](https://img.shields.io/badge/GitHub-Arafad--mouse-166534?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arafad-mouse)
 
 **Design with purpose. Engineer for impact.**
 
